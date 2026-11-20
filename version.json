@@ -1,1 +1,7 @@
-
+{
+  "latest_version_code": 2,
+  "latest_version_name": "1.1.0",
+  "changelog": "• بهبود انیمیشن ورود و تپش لوگو\n• اضافه شدن تایمر خواب تا پایان آهنگ فعلی",
+  "download_url": "https://github.com/YOUR_USERNAME/musica-updates/releases/latest",
+  "force_update": false
+}
